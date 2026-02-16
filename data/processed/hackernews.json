@@ -1,0 +1,46 @@
+[
+  {
+    "id": 47022891,
+    "title": "I fixed Windows native development",
+    "url": "https://marler8997.github.io/blog/fixed-windows/",
+    "score": 776,
+    "time": 1771154726,
+    "descendants": 372,
+    "by": "deevus",
+    "type": "story",
+    "_source": "top_stories"
+  },
+  {
+    "id": 47034275,
+    "title": "Turning Our Back on Clean Energy",
+    "url": "https://paulkrugman.substack.com/p/turning-our-back-on-clean-energy",
+    "score": 27,
+    "time": 1771245560,
+    "descendants": 1,
+    "by": "rbanffy",
+    "type": "story",
+    "_source": "top_stories"
+  },
+  {
+    "id": 46997008,
+    "title": "Resizing windows on macOS Tahoe \u2013 the saga continues",
+    "url": "https://noheger.at/blog/2026/02/12/resizing-windows-on-macos-tahoe-the-saga-continues/",
+    "score": 871,
+    "time": 1770940344,
+    "descendants": 517,
+    "by": "erickhill",
+    "type": "story",
+    "_source": "top_stories"
+  },
+  {
+    "id": 47036716,
+    "title": "Orion for Windows is taking shape",
+    "url": "https://twitter.com/OrionBrowser/status/2020866955683520993",
+    "score": 2,
+    "time": 1771257917,
+    "descendants": 0,
+    "by": "frizlab",
+    "type": "story",
+    "_source": "new_stories"
+  }
+]
