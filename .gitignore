@@ -4,6 +4,9 @@
 # Cursor IDE (do not push)
 .cursor/
 .cursor
+__pycache__/
+*.pyc
+
 # Data (optional; remove if you want to track data)
 data/raw/
 report_d.txt
